@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Feedback Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: rgb(163, 156, 157);
+      margin: 20px;
+    }
+
+    form {
+      background-color: rgb(81, 71, 60);
+      border: 1px solid green;
+      border-radius: 10px;
+      padding: 20px;
+      max-width: 600px;
+      margin: auto;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    fieldset {
+      border: 2px solid #4a90e2;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      padding: 15px;
+    }
+
+    legend {
+      color: #4a90e2;
+      font-weight: bold;
+      padding: 0 10px;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #aaa;
+      box-sizing: border-box;
+    }
+
+    input[type="radio"], input[type="checkbox"] {
+      width: auto;
+      margin-right: 5px;
+    }
+
+    button {
+      background-color: #4a90e2;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-right: 10px;
+    }
+
+    button:hover {
+      background-color: #357abd;
+    }
+  </style>
+</head>
+<body>
+  <h2 style="text-align:center; color:#4a90e2;">Website Feedback Form</h2>
+
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Personal Information</legend>
+      <label for="fullname">Full Name:</label>
+      <input type="text" id="fullname" name="fullname" value="Shusma Chhetri" required>
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" value="shusma.chhetri30@gmail.com" required>
+
+      <label for="phone">Phone Number (optional):</label>
+      <input type="tel" id="phone" name="phone" placeholder="123-456-7890">
+
+      <label>Age Group:</label>
+      <input type="radio" name="age" value="Under 18" required> Under 18
+      <input type="radio" name="age" value="18–30"> 18–30
+      <input type="radio" name="age" value="30–50"> 30–50
+      <input type="radio" name="age" value="50+"> 50+
+      
+      <label>Gender:</label>
+      <input type="radio" name="gender" value="Male" required> Male
+      <input type="radio" name="gender" value="Female"> Female
+      <input type="radio" name="gender" value="Other"> Other
+    </fieldset>
+
+    <fieldset>
+      <legend>Website Experience</legend>
+      <label for="country">Select Your Country:</label>
+      <input list="countries" id="country" name="country" placeholder="Start typing your country..." required>
+      <datalist id="countries">
+        <option value="United States">
+        <option value="Canada">
+        <option value="United Kingdom">
+        <option value="Australia">
+        <option value="India">
+      </datalist>
+
+      <label>What features do you like the most?</label>
+      <input type="checkbox" name="features" value="UI Design"> UI Design
+      <input type="checkbox" name="features" value="Content"> Content
+      <input type="checkbox" name="features" value="Speed"> Speed
+      <input type="checkbox" name="features" value="Mobile Friendliness"> Mobile Friendliness
+
+      <label for="rating">Rate your experience:</label>
+      <select id="rating" name="rating" required>
+        <option value="">Select</option>
+        <option value="Excellent">Excellent</option>
+        <option value="Good">Good</option>
+        <option value="Average">Average</option>
+        <option value="Poor">Poor</option>
+      </select>
+
+      <label for="comments">Comments or Suggestions:</label>
+      <textarea id="comments" name="comments" rows="4" placeholder="Share your feedback..."></textarea>
+
+      <label>Would you recommend our site to others?</label>
+      <input type="radio" name="recommend" value="Yes" required> Yes
+      <input type="radio" name="recommend" value="No"> No
+
+      <label for="screenshot">Upload a Screenshot:</label>
+      <input type="file" id="screenshot" name="screenshot" accept="image/*">
+
+      <label for="visit-date">Date of Visit:</label>
+      <input type="date" id="visit-date" name="visit-date" required>
+    </fieldset>
+
+    <div style="text-align:center;">
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </div>
+  </form>
+</body>
+</html>
